@@ -1,0 +1,1152 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html {
+    scroll-behavior: smooth;
+}
+body {
+    width: 100%;
+    font-family: 'Inter', sans-serif;
+    background:#FFFFFF;
+    color: #171717;
+}
+main {
+    width: 100%;
+    padding: 30px 80px;
+}
+a {
+    text-decoration: none;
+    color: inherit;
+}
+img {
+    display: block;
+    max-width: 100%;
+}
+/* NAVBAR */
+
+nav {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 25px;
+    padding-bottom: 16px;
+    border-bottom: 1px solid #eeeeee;
+}
+
+.left {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    flex-shrink: 0;
+}
+
+.left img {
+    width: 77px;
+    height: auto;
+}
+
+.left p {
+    font-size: 10px;
+    font-weight: 500;
+    background: #EDDED5;
+    padding: 5px 9px;
+    border-radius: 30px;
+    white-space: nowrap;
+}
+
+.right {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 29px;
+}
+
+.right a {
+    font-size: 12px;
+    font-weight: 500;
+    color: #171717;
+    text-decoration: none;
+    white-space: nowrap;
+    transition: 0.3s ease;
+}
+
+.right a:hover {
+    color: #999;
+}
+
+.right .contact {
+    border: 1px solid #292929;
+    border-radius: 50px;
+    padding: 9px 14px;
+}
+
+.right .contact:hover {
+    background: #171717;
+    color: white;
+}
+
+/* HERO SECTION */
+
+.hero {
+    width: 100%;
+    min-height: 85vh;
+    display: flex;
+    align-items: flex-start;
+    padding-top: 160px;
+    padding-bottom: 0;
+}
+
+.heading {
+    width: 100%;
+    max-width: none;
+    margin: 0;
+}
+
+.heading h1 {
+    font-size: 82px;
+    font-weight: 100;
+    line-height: 0.98;
+    letter-spacing: -3.5px;
+    margin-bottom: 20px;
+}
+
+.heading h6 {
+    max-width: 470px;
+    font-size: 16px;
+    font-weight: 300;
+    line-height: 1.7;
+    color: #000418;
+    margin-bottom: 25px;
+}
+
+.btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 13px 23px;
+    border-radius: 40px;
+    background: #171717;
+    color: white;
+    font-size: 13px;
+    font-weight: 500;
+    text-decoration: none;
+    transition: 0.3s ease;
+}
+
+.btn:hover {
+    background: #333;
+}
+
+
+/* SCROLL SECTION */
+
+#scroll {
+    width: 100%;
+    overflow: hidden;
+    padding: 40px 0;
+}
+
+#container {
+    display: flex;
+    width: max-content;
+    animation: logoMove 25s linear infinite;
+}
+
+.logo-group {
+    display: flex;
+    align-items: center;
+    gap: 100px;
+    padding-right: 100px;
+}
+
+.logo-group img {
+    width: 110px;
+    height: 50px;
+    object-fit: contain;
+    flex-shrink: 0;
+}
+
+@keyframes logoMove {
+    from {
+        transform: translateX(0);
+    }
+
+    to {
+        transform: translateX(-50%);
+    }
+}
+
+
+.container-1 {
+    width: 100%;
+    display: flex;
+    align-items: stretch;
+    gap: 30px;
+    margin-bottom: 90px;
+}
+
+.box {
+    flex: 1;
+    min-width: 0;
+    height: 335px;
+    background: #f4f3f3;
+    padding: 40px;
+    border-radius: 0;
+
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+.box h1 {
+    font-family: Georgia, serif;
+    font-size: 22px;
+    font-weight: 400;
+    line-height: 1.5;
+    margin-bottom: 12px;
+}
+
+.box p {
+    font-family: Georgia, serif;
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 1.6;
+    color: #333;
+    margin-bottom: 14px;
+}
+
+.box h5 {
+    font-family: Georgia, serif;
+    font-size: 13px;
+    font-weight: 400;
+    text-decoration: underline;
+    cursor: pointer;
+}
+
+
+/* OUR WORK SECTION */
+
+.work-section {
+    width: 100%;
+    margin-top: 90px;
+    margin-bottom: 40px;
+}
+
+.work-label {
+    font-size: 10px;
+    font-weight: 400;
+    margin-bottom: 28px;
+}
+
+.work-line {
+    width: 100%;
+    height: 1px;
+    background-color: #dddddd;
+    margin-bottom: 42px;
+}
+
+.work-heading {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.work-heading h1 {
+    font-family: Georgia, serif;
+    font-size: 42px;
+    font-weight: 400;
+}
+
+.all-work {
+    border: 1px solid #171717;
+    border-radius: 30px;
+    padding: 11px 22px;
+    font-family: Georgia, serif;
+    font-size: 12px;
+    transition: 0.9s;
+}
+
+.all-work:hover {
+    background: #171717;
+    color: white;
+}
+
+.work-projects {
+    width: 100%;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 25px 23px;
+    margin-top: 45px;
+    overflow: hidden;
+}
+
+.project {
+    width: 100%;
+    min-width: 0;
+    overflow: hidden;
+}
+.project img {
+    width: 100%;
+    height: auto;
+    display: block;
+    object-fit: cover;
+    transition: transform 0.6s ease;
+}
+
+.project:hover img {
+    transform: scale(1.04);
+}
+
+.project-info {
+    /* display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 12px; */
+      width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    margin-top: 12px;
+}
+
+.project-info h3 {
+    /* font-family: Georgia, serif;
+    font-size: 14px;
+    font-weight: 400; */
+      min-width: 0;
+    font-family: Georgia, serif;
+    font-size: 14px;
+    font-weight: 400;
+    overflow-wrap: break-word;
+}
+
+.project-info button {
+    /* border: 1px solid #171717;
+    border-radius: 30px;
+    padding: 4px 11px;
+    font-family: Georgia, serif;
+    font-size: 11px;
+    cursor: pointer; */
+     flex-shrink: 0;
+    white-space: nowrap;
+    background: transparent;
+    border: 1px solid #171717;
+    border-radius: 30px;
+    padding: 4px 11px;
+    font-family: Georgia, serif;
+    font-size: 11px;
+    cursor: pointer;
+   
+}
+.project-info button:hover{
+    background-color: black;
+    color: white;
+}
+
+
+/* OUR WORK SECTION */
+
+.work-section-1 {
+    width: 100%;
+    margin-top: 90px;
+    margin-bottom: 40px;
+}
+
+.work-label-1 {
+    font-size: 10px;
+    font-weight: 400;
+    margin-bottom: 28px;
+}
+
+.work-line-1 {
+    width: 100%;
+    height: 1px;
+    background-color: #dddddd;
+    margin-bottom: 42px;
+}
+
+
+/* ABOUT SECTION */
+
+.about-section {
+    width: 100%;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 30px;
+    margin-top: 80px;
+}
+
+.about-card {
+    min-height: 330px;
+    padding: 38px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.about-card span {
+    font-size: 10px;
+    font-weight: 500;
+    line-height: 1.5;
+}
+
+.about-card h2 {
+    font-family: Georgia, serif;
+    font-size: 19px;
+    font-weight: 400;
+    line-height: 1.4;
+}
+/* SECOND ROW POSITION */
+
+.card-4 {
+    grid-column: 2;
+}
+
+.card-5 {
+    grid-column: 3;
+}
+
+.card-6 {
+    grid-column: 4;
+}
+.card-1 {
+    background: #F1F5F9;
+}
+
+.card-2 {
+    background: #F1F6F5;
+}
+
+.card-3 {
+    background: #F8F8F8;
+}
+
+.card-4 {
+    background: #F8F8F8;
+}
+
+.card-5 {
+    background: #F8EDE3;
+}
+
+.card-6 {
+    background: #FFFAE7;
+}
+
+.about-card button {
+    width: fit-content;
+    background: #000;
+    color: white;
+    border: none;
+    border-radius: 30px;
+    padding: 13px 25px;
+    font-size: 11px;
+    cursor: pointer;
+}
+
+
+
+/* TEXT SECTION */
+
+#text {
+    width: 100%;
+    padding: 100px 20px 150px;
+    background-color: #fff;
+}
+
+/* HEADING */
+
+#text h1 {
+    max-width: 568px;
+    margin: 0 auto 56px;
+
+    text-align: left;
+
+    font-family: "Times New Roman", serif;
+    font-size: 40px;
+    font-weight: 400;
+    line-height: 1.2;
+    letter-spacing: -1px;
+    color: #000;
+}
+
+/* PARAGRAPH SECTION */
+
+.text-content {
+    max-width: 568px;
+    margin: 0 auto;
+
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 22px;
+    align-items: start;
+}
+
+/* PARAGRAPHS */
+
+.text-content p {
+    width: 100%;
+
+    font-family: "Times New Roman", serif;
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 1.6;
+
+    color: #333;
+}
+
+
+/* ==============================
+   OUR WORK SECTION
+============================== */
+
+.work-section-2 {
+    width: 100%;
+    margin-top: 90px;
+    margin-bottom: 40px;
+    padding: 0 6.25%;
+}
+
+.work-label-2 {
+    font-family: "Times New Roman", serif;
+    font-size: 10px;
+    font-weight: 400;
+    color: #000;
+    margin-bottom: 28px;
+}
+
+.work-line-2 {
+    width: 100%;
+    height: 1px;
+    background-color: #dddddd;
+    margin-bottom: 42px;
+}
+
+
+/* ==============================
+   TEAM SECTION
+============================== */
+
+#team {
+    width: 100%;
+    padding: 25px 6.25% 120px;
+    background-color: #fff;
+}
+
+
+/* TEAM HEADER */
+
+.team-header {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 45px;
+}
+
+.team-header h1 {
+    font-family: "Times New Roman", serif;
+    font-size: 40px;
+    font-weight: 400;
+    letter-spacing: -1px;
+    color: #000;
+}
+
+.team-header button {
+    padding: 11px 22px;
+    border: 1px solid #000;
+    border-radius: 30px;
+    background: transparent;
+    color: #000;
+    font-family: "Times New Roman", serif;
+    font-size: 12px;
+    cursor: pointer;
+}
+
+
+/* ==============================
+   TEAM GRID
+============================== */
+
+.team-container {
+    width: 100%;
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 30px;
+    align-items: start;
+}
+
+
+/* ==============================
+   JOIN TEAM CARD
+============================== */
+
+.join-card {
+    width: 100%;
+    height: 433px;
+    padding: 50px 48px;
+
+    background-color: #f0f5f3;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.join-content span {
+    font-family: "Times New Roman", serif;
+    font-size: 12px;
+    color: #000;
+}
+
+.join-content h2 {
+    font-family: "Times New Roman", serif;
+    font-size: 23px;
+    font-weight: 400;
+    line-height: 1.27;
+    margin-top: 18px;
+    color: #000;
+}
+
+.join-content p {
+    font-family: "Times New Roman", serif;
+    font-size: 12px;
+    line-height: 1.8;
+    color: #888;
+    margin-top: 12px;
+}
+
+.join-card > button {
+    width: 102px;
+    padding: 13px 10px;
+
+    border: none;
+    border-radius: 30px;
+
+    background-color: #000;
+    color: #fff;
+
+    font-family: "Times New Roman", serif;
+    font-size: 12px;
+    cursor: pointer;
+}
+
+
+/* ==============================
+   TEAM MEMBER IMAGES
+============================== */
+
+.team-member {
+    width: 100%;
+    min-width: 0;
+}
+
+.team-image {
+    width: 100%;
+    height: 369px;
+
+    position: relative;
+    overflow: hidden;
+
+    background-color: #f1f1f1;
+}
+
+.team-image img {
+    width: 100%;
+    height: 100%;
+
+    display: block;
+    object-fit: cover;
+    object-position: center;
+
+    transition: transform 0.4s ease;
+}
+
+
+.social-links {
+    position: absolute;
+    bottom: 20px;
+    left: 50%;
+
+    display: flex;
+    align-items: left;
+    gap: 7px;
+
+    transform: translate(-50%, 10px);
+
+    opacity: 0;
+    visibility: hidden;
+
+    transition: all 0.3s ease;
+}
+
+.social-links a {
+    width: 32px;
+    height: 32px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background: #000;
+    color: #fff;
+
+    border-radius: 50%;
+    font-size: 15px;
+    text-decoration: none;
+}
+
+.team-image:hover .social-links {
+    opacity: 1;
+    visibility: visible;
+    transform: translate(-50%, 0);
+}
+
+
+
+/* ICON HOVER */
+
+.social-links a:hover {
+    background-color: #444;
+}
+
+
+
+
+.member-info {
+    width: 100%;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    margin-top: 20px;
+    gap: 8px;
+}
+
+.member-info h3 {
+    font-family: "Times New Roman", serif;
+    font-size: 16px;
+    font-weight: 400;
+    color: #000;
+}
+
+.member-info button {
+    padding: 4px 12px;
+
+    border: 1px solid #000;
+    border-radius: 20px;
+
+    background-color: transparent;
+    color: #000;
+
+    font-family: "Times New Roman", serif;
+    font-size: 12px;
+
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.member-info button:hover {
+    background-color: #000;
+    color: #fff;
+}
+
+
+/* ==============================
+   TESTIMONIAL SECTION
+============================== */
+
+.testimonial-section {
+    width: 100%;
+    padding: 70px 7.4% 100px;
+    background-color: #fff;
+}
+
+/* TESTIMONIAL ITEM */
+
+.testimonial-item {
+    width: 100%;
+    max-width: 775px;
+    margin-left: auto;
+
+    display: grid;
+    grid-template-columns: 190px 1fr;
+    column-gap: 30px;
+
+    padding-bottom: 75px;
+}
+
+/* CLIENT LOGO IMAGE */
+
+.testimonial-logo {
+    width: 100%;
+    padding-top: 8px;
+}
+
+.testimonial-logo img {
+    width: 110px;
+    height: auto;
+    display: block;
+    object-fit: contain;
+}
+
+/* TESTIMONIAL CONTENT */
+
+.testimonial-content {
+    width: 100%;
+}
+
+.testimonial-content h2 {
+    font-family: "Times New Roman", serif;
+    font-size: 25px;
+    font-weight: 400;
+    line-height: 1.5;
+    letter-spacing: -0.5px;
+    color: #000;
+
+    margin-bottom: 30px;
+}
+
+.testimonial-content p {
+    font-family: "Times New Roman", serif;
+    font-size: 13px;
+    font-weight: 400;
+    line-height: 1.5;
+    color: #111;
+
+    margin-bottom: 32px;
+}
+
+.testimonial-content p:last-child {
+    margin-bottom: 0;
+}
+
+/* DIVIDER LINE */
+
+.testimonial-line {
+    width: 100%;
+    max-width: 775px;
+    height: 1px;
+
+    background-color: #dedede;
+
+    margin: 0 0 65px auto;
+}
+
+/* CONTACT SECTION */
+
+#contact {
+    width: 87%;
+    min-height: 530px;
+    margin: 40px auto 0;
+    background-color: #F0F5F3;
+    display: flex;
+    padding: 80px;
+    box-sizing: border-box;
+}
+
+/* LEFT SIDE */
+
+.contact-left {
+    width: 32%;
+    padding-top: 2px;
+}
+
+.contact-left p {
+    font-size: 12px;
+    font-weight: 400;
+    color: #000;
+}
+
+/* RIGHT SIDE */
+
+.contact-right {
+    width: 68%;
+}
+
+.contact-right h1 {
+    font-size: 50px;
+    line-height: 1.27;
+    font-weight: 400;
+    letter-spacing: -1.5px;
+    color: #000;
+    margin: 0 0 12px;
+}
+
+.contact-right p {
+    font-size: 17px;
+    line-height: 1.5;
+    color: #000;
+    margin-bottom: 40px;
+}
+
+/* BUTTON */
+
+.contact-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    background: #000;
+    color: #fff;
+    padding: 14px 26px;
+    border-radius: 50px;
+    text-decoration: none;
+    font-size: 11px;
+    font-weight: 500;
+    transition: 0.3s ease;
+}
+
+.contact-btn:hover {
+    background: #333;
+    transform: translateY(-2px);
+}
+
+/* BLOG SECTION */
+
+#blog {
+    width: 87.5%;
+    margin: 25px auto 0;
+    padding-bottom: 60px;
+}
+
+
+/* BLOG HEADER */
+
+.blog-header {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 48px;
+}
+
+.blog-header h1 {
+    font-size: 40px;
+    font-weight: 400;
+    letter-spacing: -1.2px;
+    line-height: 1.2;
+    color: #000;
+    margin: 0;
+}
+
+.see-all {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 11px 22px;
+    border: 1px solid #000;
+    border-radius: 50px;
+    color: #000;
+    text-decoration: none;
+    font-size: 12px;
+    transition: 0.3s ease;
+}
+
+.see-all:hover {
+    background-color: #000;
+    color: #fff;
+}
+
+
+/* BLOG CARDS */
+
+.blog-container {
+    width: 100%;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 30px;
+}
+
+.blog-card {
+    width: 100%;
+    overflow: hidden;
+}
+
+.blog-card img {
+    width: 100%;
+    height: 279px;
+    object-fit: cover;
+    display: block;
+    margin-bottom: 12px;
+    transition: transform 0.4s ease;
+}
+
+
+/* IMAGE HOVER */
+
+.blog-card:hover img {
+    transform: scale(1.09);
+}
+
+
+/* BLOG TITLE */
+
+.blog-card h3 {
+    font-size: 15px;
+    font-weight: 400;
+    line-height: 1.45;
+    letter-spacing: -0.2px;
+    color: #000;
+    margin: 0 0 14px;
+}
+
+
+/* READ MORE */
+
+.blog-card a {
+    font-size: 12px;
+    font-weight: 400;
+    color: #000;
+    text-decoration: none;
+}
+
+.blog-card a:hover {
+    text-decoration: underline;
+}
+
+
+/* FOOTER SECTION */
+
+#footer {
+    width: 87.5%;
+    margin: 40px auto 0;
+    padding-top: 30px;
+    background: #fff;
+}
+
+/* FOOTER CONTAINER */
+
+.footer-container {
+    width: 100%;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    gap: 30px;
+    min-height: 355px;
+}
+
+/* BRAND */
+
+.footer-brand {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+.footer-brand img {
+    width: 70px;
+    height: auto;
+    object-fit: contain;
+    margin-bottom: 38px;
+}
+
+/* SOCIAL ICONS */
+
+.footer-social {
+    display: flex;
+    gap: 5px;
+}
+
+.footer-social a {
+    width: 29px;
+    height: 29px;
+    border-radius: 50%;
+    background: #edf6fc;
+    color: #000;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.footer-social a:hover {
+    background: #000;
+    color: #fff;
+}
+
+/* FOOTER COLUMNS */
+
+.footer-column {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+.footer-column h3 {
+    width: 100%;
+    font-size: 14px;
+    font-weight: 400;
+    color: #000;
+    padding-bottom: 15px;
+    margin-bottom: 15px;
+    border-bottom: 1px solid #dedede;
+}
+
+.footer-column > a {
+    font-size: 11px;
+    color: #000;
+    text-decoration: none;
+    margin-bottom: 19px;
+    transition: 0.3s;
+}
+
+.footer-column > a:hover {
+    opacity: 0.5;
+}
+
+/* MORE TEMPLATES BUTTON */
+
+.footer-column .footer-btn {
+    background: #000;
+    color: #fff;
+    padding: 14px 25px;
+    border-radius: 50px;
+    margin-top: 6px;
+    font-size: 11px;
+}
+
+.footer-column .footer-btn:hover {
+    background: #333;
+    opacity: 1;
+}
+
+/* FOOTER BOTTOM */
+
+.footer-bottom {
+    width: 100%;
+    min-height: 68px;
+    border-top: 1px solid #dedede;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.footer-bottom p {
+    font-size: 11px;
+    color: #999;
+}
+
+.footer-bottom a {
+    color: #000;
+    text-decoration: underline;
+}
+
+.footer-bottom div {
+    display: flex;
+    gap: 32px;
+}
+
+.footer-bottom div a {
+    font-size: 11px;
+    color: #999;
+    text-decoration: none;
+}
+
